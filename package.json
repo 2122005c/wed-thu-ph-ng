@@ -1,0 +1,1 @@
+{"name":"thue-phong","version":"1.0.0","scripts":{"start":"node server.js"},"dependencies":{"express":"^5.1.0","mssql":"^11.0.1","multer":"^2.0.2"}}
